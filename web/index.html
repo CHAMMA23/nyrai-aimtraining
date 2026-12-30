@@ -1,0 +1,53 @@
+<html>
+	<head>
+		<meta charset="UTF-8">
+        <script>
+            window.addEventListener('message', (event) => {
+                if (event.data.type === 'setHealth') {
+                    document.getElementById('health-bar').style.width = `${event.data.percent}%`;
+                }
+            });
+        </script>
+	</head>
+	<body style="background: transparent !important; overflow: hidden;" >
+        <div style="display: flex; align-items: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="86" height="22" viewBox="0 0 86 22" fill="none" style="position: absolute">
+                <g filter="url(#filter0_d_3150_66)" data-figma-bg-blur-radius="20.2778">
+                    <path d="M5.4737 9.40084C4.77744 7.79408 5.95529 6 7.70642 6H78.2936C80.0447 6 81.2226 7.79408 80.5263 9.40084L78.3019 14.5342C77.9162 15.4241 77.039 16 76.0691 16H9.93086C8.96101 16 8.08376 15.4241 7.69814 14.5342L5.4737 9.40084Z" fill="#1B0207" fill-opacity="0.6" shape-rendering="crispEdges"/>
+                    <path d="M5.4737 9.40084C4.77744 7.79408 5.95529 6 7.70642 6H78.2936C80.0447 6 81.2226 7.79408 80.5263 9.40084L78.3019 14.5342C77.9162 15.4241 77.039 16 76.0691 16H9.93086C8.96101 16 8.08376 15.4241 7.69814 14.5342L5.4737 9.40084Z" fill="url(#paint0_radial_3150_66)" fill-opacity="0.29" shape-rendering="crispEdges"/>
+                    <path d="M7.70605 6.20312H78.2939C79.899 6.20338 80.978 7.84756 80.3398 9.32031L78.1162 14.4531C77.7628 15.2688 76.9583 15.7968 76.0693 15.7969H9.93066C9.04171 15.7968 8.23725 15.2688 7.88379 14.4531L5.66016 9.32031C5.02196 7.84756 6.10105 6.20337 7.70605 6.20312Z" stroke="#FC264C" stroke-width="0.405556" shape-rendering="crispEdges"/>
+                </g>
+                <defs>
+                    <filter id="filter0_d_3150_66" x="-15.0073" y="-14.2778" width="116.015" height="50.5556" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                        <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                        <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                        <feMorphology radius="0.405556" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_3150_66"/>
+                        <feOffset/>
+                        <feGaussianBlur stdDeviation="2.43333"/>
+                        <feComposite in2="hardAlpha" operator="out"/>
+                        <feColorMatrix type="matrix" values="0 0 0 0 0.451923 0 0 0 0 0 0 0 0 0 0.080248 0 0 0 0.86 0"/>
+                        <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_3150_66"/>
+                        <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_3150_66" result="shape"/>
+                    </filter>
+                    <clipPath id="bgblur_0_3150_66_clip_path" transform="translate(15.0073 14.2778)">
+                        <path d="M5.4737 9.40084C4.77744 7.79408 5.95529 6 7.70642 6H78.2936C80.0447 6 81.2226 7.79408 80.5263 9.40084L78.3019 14.5342C77.9162 15.4241 77.039 16 76.0691 16H9.93086C8.96101 16 8.08376 15.4241 7.69814 14.5342L5.4737 9.40084Z"/>
+                    </clipPath>
+                    <radialGradient id="paint0_radial_3150_66" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(79.075 11) rotate(-180) scale(48.8583 50.2164)">
+                        <stop stop-color="#FC264C"/>
+                        <stop offset="1" stop-color="#0A090E" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="6" viewBox="0 0 57 6" style="position: absolute; padding-left: 0.5rem;" preserveAspectRatio="none">
+                <defs>
+                    <clipPath id="clip-right-cut">
+                        <rect x="0" y="0" width="57" height="6" style="width: 0%;" id="health-bar"></rect>
+                    </clipPath>
+                </defs>
+                <g clip-path="url(#clip-right-cut)">
+                    <path d="M0.42976 1.1051C0.222982 0.573383 0.615214 0 1.18572 0H55.8143C56.3848 0 56.777 0.573382 56.5702 1.1051L54.8678 5.48287C54.7465 5.79464 54.4463 6 54.1118 6H2.88819C2.55367 6 2.25347 5.79464 2.13223 5.48287L0.42976 1.1051Z" fill="#FC264C"/>
+                </g>
+            </svg>
+        </div>
+	</body>
+</html>
