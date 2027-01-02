@@ -40,6 +40,11 @@ end
 
 local function giveWeapon(source, weaponName)
     local fallback = fallbackMap[weaponName]
+    -- Base weapons come out in the player's equipped locker skin.
+    if GetResourceState('shop') == 'started' then
+        local ok, skinned = pcall(function() return exports.shop:ResolveWeaponSkin(source, weaponName) end)
+        if ok and type(skinned) == 'string' then weaponName = skinned end
+    end
     local activityWeapons = { [weaponName] = 9999 }
     exports.core:GiveWeapon(source, weaponName, 9999)
     if fallback then
